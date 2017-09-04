@@ -1,6 +1,7 @@
 Docker-compose file:
 
-`testing:
+`
+testing:
  image: comicrelief/php7-slim:latest
  volumes:
    - /Users/nicolasquillet/workspace/dev/testing:/var/www/html
