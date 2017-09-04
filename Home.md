@@ -1,6 +1,5 @@
 Docker-compose file:
 
-`
 testing:
  image: comicrelief/php7-slim:latest
  volumes:
@@ -17,4 +16,6 @@ slim-example-mysql:
  environment:
    MYSQL_ROOT_PASSWORD: mypassword
    MYSQL_DATABASE: slim-example
-`
+
+
+`Test de code`
