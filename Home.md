@@ -1,9 +1,8 @@
 Docker-compose file:
-`
-testing:
- image: comicrelief/php7-slim:latest
- volumes:
-   - /Users/nicolasquillet/workspace/dev/testing:/var/www/html
+`testing:`
+ `image: comicrelief/php7-slim:latest`
+ `volumes:`
+   `- /Users/nicolasquillet/workspace/dev/testing:/var/www/html`
  ports:
    - "9001:80"
  environment:
