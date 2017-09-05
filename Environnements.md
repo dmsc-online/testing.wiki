@@ -9,6 +9,8 @@
 
 ### Généralités
 - Niveau d'erreur à E_ALL
+- Version PHP > 5.6
+- Extension CURL activée
 
 ### Docker
 - Installation de [Docker for Mac](https://docs.docker.com/docker-for-mac/)
