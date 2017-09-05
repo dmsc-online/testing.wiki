@@ -1,8 +1,8 @@
 # SOMMAIRE
 
 * ## Environnements
-* * ### Développement
-* * ### Intégration
-* * ### Validation
-* * ### Production
+ * ### Développement
+ * ### Intégration
+ * ### Validation
+ * ### Production
 
