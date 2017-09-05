@@ -65,4 +65,6 @@ Le workflow le plus adapté pour le travail collaboratif est le GitFlow, il est 
 
 # Intégration
 
+# Validation
+
 # Production
