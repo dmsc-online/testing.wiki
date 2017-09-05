@@ -4,6 +4,7 @@
 - Indentation et formatage aux normes PSR 1-2 (Raccourcis permettant un reformatage est un plus)
 - Intégration de git à l'IDE (History, Commits, Couleurs Affichage des fichiers [nouveaux|modifiés|stagged|supprimés])
 - Support de PHP Unit
+- Plugin SonarLint (Version IDE de SonarQube)
 
 ## Configuration serveur
 
