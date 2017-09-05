@@ -3,6 +3,7 @@
 - Un IDE (ici PHP Storm), configuré pour la version PHP 5.6
 - Indentation et formatage aux normes PSR 1-2 (Raccourcis permettant un reformatage est un plus)
 - Intégration de git à l'IDE (History, Commits, Couleurs Affichage des fichiers [nouveaux|modifiés|stagged|supprimés])
+- Support de PHP Unit
 
 ## Configuration serveur
 ### Docker
