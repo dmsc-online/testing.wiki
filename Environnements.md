@@ -5,6 +5,7 @@
 - Intégration de git à l'IDE (History, Commits, Couleurs Affichage des fichiers [nouveaux|modifiés|stagged|supprimés])
 - Support de PHP Unit
 - Plugin SonarLint (Version IDE de SonarQube)
+- Support de Docker dans l'IDE (facultatif)
 
 ## Configuration serveur
 
