@@ -6,6 +6,10 @@
 - Support de PHP Unit
 
 ## Configuration serveur
+
+### Généralités
+- Niveau d'erreur à E_ALL
+
 ### Docker
 - Installation de [Docker for Mac](https://docs.docker.com/docker-for-mac/)
 - Création ou complétion du fichier dans /Users/nicolasquillet/workspace/docker-compose.yml
