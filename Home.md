@@ -1,6 +1,6 @@
 # SOMMAIRE
 
-* ## [Environnements](Environnements)
+## [Environnements](Environnements)
   * ### Développement
   * ### Intégration
   * ### Validation
